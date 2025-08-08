@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Looper Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Video Looper 🎞 v1.0 - Aktif hingga: 2025-09-02</h2>
+
+    <label>1. Pilih Video Input:</label>
+    <input type="file" id="videoInput">
+    
+    <label>2. Pilih Metode Looping:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="loopMethod" value="halus" checked> Halus (Seamless Re-encode) - Direkomendasikan</label>
+      <label><input type="radio" name="loopMethod" value="cepat"> Cepat (Copy Stream) - Risiko jeda/patah</label>
+      <label><input type="radio" name="loopMethod" value="transisi"> Transisi Wipe - Menambah efek visual</label>
+    </div>
+
+    <label><input type="checkbox" id="replaceAudio"> Hapus atau Ganti Audio Asli</label>
+    <input type="file" id="audioInput" disabled>
+
+    <label>3. Tentukan Durasi Hasil Video (Menit):</label>
+    <input type="number" id="videoDuration" value="1" min="1">
+
+    <label>4. Lokasi Penyimpanan Hasil:</label>
+    <input type="text" id="outputLocation" placeholder="Pilih folder (simulasi)">
+    
+    <button onclick="processLooping()">Jalankan Proses Looping</button>
+    <p id="status">Status: Siap</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
